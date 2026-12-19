@@ -3,6 +3,7 @@
 Copyright (c) 2026 JuniorCloud LLC and FrameForge contributors.
 
 Kernel files that must carry a header:
+- site/js/adapter.js
 - site/js/extras.js
 - site/js/net.js
 - site/sidecars/bitnetCloud.js

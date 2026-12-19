@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Seasons — FrameForge 2D</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" href="css/app.css"/>
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <b>FRAMEFORGE</b>
+    <span class="hdr-tools">
+      <a href="https://github.com/cloudcover95/FrameForge2D" target="_blank" rel="noopener">GitHub</a>
+      <a href="index.html">Menu</a>
+    </span>
+  </header>
+  <section class="screen">
+    <h1>Season</h1>
+    <div class="row" id="seasonCards">
+      <a class="card" data-stage="alpine_glass" href="play.html?p1=vesper&amp;p2=quill&amp;stage=alpine_glass&amp;cpu=1"><div class="swatch" style="background:#3a6a88"></div><h3>Alpine Glass</h3><p>autumn</p></a>
+      <a class="card" data-stage="bloomreach" href="play.html?p1=vesper&amp;p2=quill&amp;stage=bloomreach&amp;cpu=1"><div class="swatch" style="background:#4aa36a"></div><h3>Bloomreach</h3><p>spring</p></a>
+      <a class="card" data-stage="neon_hearth" href="play.html?p1=vesper&amp;p2=quill&amp;stage=neon_hearth&amp;cpu=1"><div class="swatch" style="background:#6a3a88"></div><h3>Neon Hearth</h3><p>winter</p></a>
+      <a class="card" data-stage="sunarch" href="play.html?p1=vesper&amp;p2=quill&amp;stage=sunarch&amp;cpu=1"><div class="swatch" style="background:#e0a040"></div><h3>Sunarch</h3><p>summer</p></a>
+    </div>
+  </section>
+</div>
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var p1 = q.get("p1");
+    var elev = q.get("elev");
+    var trit = q.get("trit");
+    if (!p1 && !elev && !trit) return;
+    document.querySelectorAll("#seasonCards a.card").forEach(function (a) {
+      var u = new URL(a.getAttribute("href"), location.href);
+      if (p1) u.searchParams.set("p1", p1);
+      if (elev) u.searchParams.set("elev", elev);
+      if (trit) u.searchParams.set("trit", trit);
+      a.setAttribute("href", "play.html?" + u.searchParams.toString());
+    });
+  })();
+</script>
+</body>
+</html>

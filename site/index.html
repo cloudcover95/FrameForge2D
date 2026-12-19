@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>FrameForge 2D</title>
+<link rel="manifest" href="manifest.webmanifest"/>
+<link rel="stylesheet" href="css/app.css"/>
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <b>FRAMEFORGE</b>
+    <span class="hdr-tools">
+      <a href="stages.html">Seasons</a>
+      <a href="roster.html">Roster</a>
+      <a href="https://github.com/cloudcover95/FrameForge2D" target="_blank" rel="noopener">GitHub</a>
+    </span>
+  </header>
+  <section class="hall">
+    <div class="banner left" aria-hidden="true">
+      <svg viewBox="0 0 8 8" xmlns="http://www.w3.org/2000/svg"><rect width="8" height="8" fill="#3a2a14"/><rect x="2" y="2" width="4" height="4" fill="#c48a38"/><rect x="2" y="1" width="1" height="2" fill="#6a3a18"/><rect x="5" y="1" width="1" height="2" fill="#6a3a18"/><rect x="3" y="3" width="1" height="1" fill="#f4e8d0"/><rect x="5" y="3" width="1" height="1" fill="#f4e8d0"/></svg>
+      <svg viewBox="0 0 8 8" xmlns="http://www.w3.org/2000/svg"><rect width="8" height="8" fill="#3a2a14"/><rect x="3" y="1" width="2" height="2" fill="#f4e0c0"/><rect x="2" y="0" width="4" height="2" fill="#2a4018"/><rect x="2" y="3" width="4" height="4" fill="#3d5c32"/><rect x="6" y="3" width="2" height="1" fill="#c8d0c0"/></svg>
+    </div>
+    <section class="screen parchment">
+      <h1>FrameForge 2D</h1>
+      <p class="sub">Mode, player count, CPU fill, then fight.</p>
+      <form id="boot" action="play.html" method="get">
+        <fieldset>
+          <legend>Mode</legend>
+          <label><input type="radio" name="mode" value="cpu" checked/> vs CPU</label>
+          <label><input type="radio" name="mode" value="local"/> Couch (one keyboard)</label>
+          <label><input type="radio" name="mode" value="party"/> Online party</label>
+        </fieldset>
+        <div class="opt-pair">
+          <fieldset>
+            <legend>Players</legend>
+            <label><input type="radio" name="n" value="2" checked/> 2</label>
+            <label><input type="radio" name="n" value="3"/> 3</label>
+            <label><input type="radio" name="n" value="4"/> 4 FFA</label>
+          </fieldset>
+          <fieldset>
+            <legend>Lives</legend>
+            <label><input type="radio" name="stocks" value="2"/> 2</label>
+            <label><input type="radio" name="stocks" value="3"/> 3</label>
+            <label><input type="radio" name="stocks" value="4" checked/> 4</label>
+            <label><input type="radio" name="stocks" value="5"/> 5</label>
+          </fieldset>
+        </div>
+        <fieldset>
+          <legend>This keyboard</legend>
+          <label><input type="radio" name="locals" value="1" checked/> 1 human</label>
+          <label><input type="radio" name="locals" value="2"/> 2 humans</label>
+          <label><input type="radio" name="locals" value="3"/> 3 humans</label>
+          <label><input type="radio" name="locals" value="4"/> 4 humans</label>
+          <label><input type="checkbox" name="fill" value="1" checked/> CPU fills empty slots</label>
+        </fieldset>
+        <fieldset>
+          <legend>CPU difficulty</legend>
+          <label><input type="radio" name="diff" value="easy" checked/> Easy</label>
+          <label><input type="radio" name="diff" value="normal"/> Normal</label>
+          <label><input type="radio" name="diff" value="hard"/> Hard</label>
+        </fieldset>
+        <fieldset>
+          <legend>Rules</legend>
+          <label><input type="checkbox" name="items" value="1"/> Items</label>
+        </fieldset>
+        <fieldset>
+          <legend>Extras</legend>
+          <label><input type="checkbox" name="plats" value="1" checked/> Enhanced platforms</label>
+          <label><input type="checkbox" name="parry" value="1" checked/> Parry</label>
+          <label><input type="checkbox" name="dodge" value="1" checked/> Air dodge</label>
+          <label><input type="checkbox" name="rage" value="1" checked/> Rage after 100%</label>
+          <label><input type="checkbox" name="dashatk" value="1"/> Dash attack</label>
+          <label><input type="checkbox" name="ult" value="1"/> Ultimates</label>
+          <label><input type="checkbox" name="elev" value="1"/> Elevator sandbox</label>
+          <label><input type="checkbox" name="trit" value="1"/> BitNet Trit-Pack (skip-zero)</label>
+        </fieldset>
+        <fieldset>
+          <legend>Season</legend>
+          <select name="stage">
+            <option value="alpine_glass">Alpine Glass</option>
+            <option value="bloomreach">Bloomreach</option>
+            <option value="sunarch">Sunarch</option>
+            <option value="neon_hearth">Neon Hearth</option>
+          </select>
+        </fieldset>
+        <fieldset>
+          <legend>Roster order</legend>
+          <select name="p1"><option value="vesper">P1 Vesper</option><option value="quill">P1 Quill</option><option value="relay">P1 Relay</option><option value="forge">P1 Forge</option></select>
+          <select name="p2"><option value="quill" selected>P2 Quill</option><option value="vesper">P2 Vesper</option><option value="relay">P2 Relay</option><option value="forge">P2 Forge</option></select>
+          <select name="p3"><option value="relay" selected>P3 Relay</option><option value="vesper">P3 Vesper</option><option value="quill">P3 Quill</option><option value="forge">P3 Forge</option></select>
+          <select name="p4"><option value="forge" selected>P4 Forge</option><option value="vesper">P4 Vesper</option><option value="quill">P4 Quill</option><option value="relay">P4 Relay</option></select>
+        </fieldset>
+        <p><button class="primary" type="submit">Start</button></p>
+      </form>
+      <div class="row">
+        <a class="card" href="play.html?mode=cpu&amp;n=4&amp;locals=1&amp;fill=1&amp;diff=easy&amp;p1=vesper&amp;p2=quill&amp;p3=relay&amp;p4=forge&amp;stage=alpine_glass"><h3>FFA vs 3 CPUs</h3><p>Easy bots</p></a>
+        <a class="card" href="play.html?mode=cpu&amp;n=2&amp;locals=1&amp;fill=1&amp;diff=easy&amp;p1=vesper&amp;p2=quill&amp;stage=alpine_glass"><h3>1v1 Easy CPU</h3></a>
+        <a class="card" href="play.html?mode=local&amp;n=2&amp;locals=2&amp;fill=0&amp;p1=vesper&amp;p2=quill&amp;stage=alpine_glass"><h3>Couch 1v1</h3></a>
+        <a class="card" href="play.html?mode=cpu&amp;n=2&amp;locals=1&amp;fill=1&amp;diff=normal&amp;elev=1&amp;trit=1&amp;p1=vesper&amp;p2=quill&amp;stage=bloomreach"><h3>Elevator + Trit</h3><p>Vertical shaft · skip-zero</p></a>
+      </div>
+      <p class="sub">P1 WASD J K L · P2 arrows , . / · P3 TFGH Y U I · P4 numpad 8456 7 9 1 · gamepads 1–4</p>
+      <p class="sub">Touch pads always drive P1. Party: create/join on the fight page after Start.</p>
+      <script>
+        (function () {
+          var f = document.getElementById("boot");
+          if (!f) return;
+          f.addEventListener("submit", function () {
+            ["plats", "parry", "dodge", "rage", "dashatk", "elev", "ult", "trit"].forEach(function (k) {
+              if (!f.querySelector("[name=" + k + "]:checked")) {
+                var h = document.createElement("input");
+                h.type = "hidden";
+                h.name = k;
+                h.value = "0";
+                f.appendChild(h);
+              }
+            });
+          });
+        })();
+      </script>
+    </section>
+    <div class="banner right" aria-hidden="true">
+      <svg viewBox="0 0 8 8" xmlns="http://www.w3.org/2000/svg"><rect width="8" height="8" fill="#3a2a14"/><rect x="3" y="1" width="2" height="2" fill="#e8c8e8"/><rect x="2" y="0" width="4" height="2" fill="#4a1060"/><rect x="2" y="3" width="4" height="4" fill="#7a3088"/><rect x="6" y="2" width="1" height="3" fill="#e0a040"/></svg>
+      <svg viewBox="0 0 8 8" xmlns="http://www.w3.org/2000/svg"><rect width="8" height="8" fill="#3a2a14"/><rect x="2" y="1" width="4" height="5" fill="#70d0e0"/><rect x="3" y="2" width="2" height="2" fill="#e8ffff"/><rect x="1" y="3" width="2" height="3" fill="#40a0c0"/><rect x="5" y="3" width="2" height="3" fill="#40a0c0"/></svg>
+    </div>
+  </section>
+</div>
+</body>
+</html>

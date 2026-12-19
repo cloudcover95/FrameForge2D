@@ -1,0 +1,9 @@
+{
+  "name": "FrameForge 2D",
+  "short_name": "FrameForge",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0e0906",
+  "theme_color": "#e0a040",
+  "description": "Local-first 60 Hz platform fighter web beta."
+}
