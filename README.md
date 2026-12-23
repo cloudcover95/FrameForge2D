@@ -1,4 +1,6 @@
-# FrameForge 2D
+# FrameForge 2D (scene pack)
+
+**Note on naming:** FrameForge collides with established commercial previz software. Prefer systems-native alias (`scenecore` or ports under `gaia` / `JuniorStoneField`) to match `goldend` / `osai` / `gaia` stack. Protocol remains `goldend-osai-omega/1`.
 
 Hard-split web/itch kernel from [FrameForge](https://github.com/cloudcover95/FrameForge).
 
