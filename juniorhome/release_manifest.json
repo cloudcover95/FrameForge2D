@@ -1,0 +1,181 @@
+{
+  "protocol": "goldend-osai-omega/1",
+  "id": "frameforge.2d",
+  "version": "0.4.2",
+  "prev_close": "712f7f49507aaa3b",
+  "file_count": 32,
+  "total_bytes": 9255743,
+  "tree_sha256": "5bb4cbf7e10e16c8dd7b6a009943ce24f5abdc6b6c29b1aee77852e5fad3fc98",
+  "invariants": {
+    "bind": "127.0.0.1",
+    "hz": 60,
+    "rate": 0.05,
+    "scale_knockback": false,
+    "zero_multiply_tick": true,
+    "offline_self_contained": true
+  },
+  "note": "receipt: FrameForge2D v0.4.2 release manifest verified | files=32 bytes=9255743 | bind=127.0.0.1,hz=60,scale_knockback=false,zero_multiply_tick=true,rate=0.05",
+  "close": "4e19b86aa7faeed1",
+  "files": [
+    {
+      "path": "docs/TRIT_CONTRACT.md",
+      "bytes": 3009,
+      "sha256": "94bccda5f012a9e93de85e474eabc4c3efcc572a3754c6ee8dc9b4d4e54587d8"
+    },
+    {
+      "path": "engine/camera_2d.py",
+      "bytes": 3145,
+      "sha256": "81f64a40695e0e00711fd86339cdb9c47463adf5c9e48ee369b848912cfd8495"
+    },
+    {
+      "path": "engine/dash_curve_2d.py",
+      "bytes": 2374,
+      "sha256": "79e8019a1a1f0efdb02b88bfb319688412f463ea4cb2b8c28152ed6b89445865"
+    },
+    {
+      "path": "engine/hitstop_2d.py",
+      "bytes": 1877,
+      "sha256": "8d610fba75316e11c2d1b2da283685a57e7767d8b960eec0e46c75ab83cdf347"
+    },
+    {
+      "path": "engine/jump_arc_2d.py",
+      "bytes": 2757,
+      "sha256": "96528c41db0b1c69b9299b8ff8b6e6eb15479bb5f041c54a81e33ec571f07390"
+    },
+    {
+      "path": "engine/knockback_decay_2d.py",
+      "bytes": 1856,
+      "sha256": "03616c5926b1562682c1358e355abc5a7d0c83314016b0aed9ffaa1f317262e2"
+    },
+    {
+      "path": "engine/sprite_grid.py",
+      "bytes": 3116,
+      "sha256": "716bfe54c81e14f58bee24426e99d626d0cb82530c096b66b25a87c2cbb0253f"
+    },
+    {
+      "path": "engine/swept_aabb_2d.py",
+      "bytes": 2058,
+      "sha256": "e77352d4323996db557ad4ab29b5602d67f984cf889b9f34ee8fadeebb3bf330"
+    },
+    {
+      "path": "engine/trit_tick_2d.py",
+      "bytes": 5804,
+      "sha256": "37e4ce5e7fe411018f725e6462d571b571fb1a96010045fa16268624397a87a6"
+    },
+    {
+      "path": "juniorhome/app.json",
+      "bytes": 538,
+      "sha256": "63e796fd8a2180520939238ff54cc94206797e64da71703a309cb12c316d7d92"
+    },
+    {
+      "path": "site/404.html",
+      "bytes": 149,
+      "sha256": "ac71b2cc05326ed6f4ce0d20ea4d513583ee9ef9d566144b9e7a72dfe0c09fdd"
+    },
+    {
+      "path": "site/audio/forge_your_frame.mp3",
+      "bytes": 1520758,
+      "sha256": "ed080977933b3f90c44b3e339a4a85539bf89568335b9ed72577ab175e7606fd"
+    },
+    {
+      "path": "site/audio/gold_on_the_stone.mp3",
+      "bytes": 1618560,
+      "sha256": "5dd079995b93b887d575896600fbeeb436eb084d182774aa75ddab65f5076d18"
+    },
+    {
+      "path": "site/audio/temper_the_year.mp3",
+      "bytes": 4341982,
+      "sha256": "44fa7027f1bcdd17fe415e5e2a80c6d360189ff9902778b25f6908d9a3cc504a"
+    },
+    {
+      "path": "site/audio/the_seasonal_forge.mp3",
+      "bytes": 1604767,
+      "sha256": "6c8836505dffca29b5f9b91e97be90aa44ec9cbaf8b167fec2c60b69f716d6b7"
+    },
+    {
+      "path": "site/css/app.css",
+      "bytes": 7418,
+      "sha256": "521a73519c378e5d7108a34505db2e409d0577a24ff7483a2d800b33da002a95"
+    },
+    {
+      "path": "site/data/cloud_moves.json",
+      "bytes": 458,
+      "sha256": "8ca9282525cc6fbda4b4b2b3afb02b1f5442d89f1d8a284cfdb7049d6f60e60e"
+    },
+    {
+      "path": "site/data/seasons.json",
+      "bytes": 523,
+      "sha256": "546b3578083f65fec06f18ef640c011ccdbb100056d28023c41d12627e927f29"
+    },
+    {
+      "path": "site/host.html",
+      "bytes": 705,
+      "sha256": "8c302e0631120c1a4a7720472cf8abff9309c30a1f2b54026096d8bf2258e1d2"
+    },
+    {
+      "path": "site/index.html",
+      "bytes": 8171,
+      "sha256": "d3606c40da4f222ff253e56f6c1ee14313f0308eb6a0ab4b1665085344105c6d"
+    },
+    {
+      "path": "site/js/adapter.js",
+      "bytes": 82109,
+      "sha256": "28323fd89b41ecbc5da695f9142bb992004c19cdd1c7cc13b2f12aafe43a51af"
+    },
+    {
+      "path": "site/js/extras.js",
+      "bytes": 4482,
+      "sha256": "817cce78a1ac9f8793702417e887e6c989e97ec9d98bb772f943bfc6a2e05bfb"
+    },
+    {
+      "path": "site/js/kernel.json",
+      "bytes": 3533,
+      "sha256": "c8a8dfa6a9e1e251fc6a4f9a439d129274fbd8525a1baab46c49920a03ae8f5f"
+    },
+    {
+      "path": "site/js/net.js",
+      "bytes": 4556,
+      "sha256": "3780cac917b11d4336ee1b2989f6102d5643392a7d375663c1a36a3de674765b"
+    },
+    {
+      "path": "site/js/pibrowser_bootstrap.js",
+      "bytes": 1858,
+      "sha256": "979ee3225b4fa075c73b85c9f831eba5a9297f910a6053305f5b7db3d9d60529"
+    },
+    {
+      "path": "site/manifest.webmanifest",
+      "bytes": 233,
+      "sha256": "f2fe614828f48a7ff74956479259316efbb7fba27b1bcac76c75925da5982a15"
+    },
+    {
+      "path": "site/pi.html",
+      "bytes": 1729,
+      "sha256": "51110c95cd26d70afdad6faf31d33cf0aea3bf31f95afe8c705cc6c1c4d69999"
+    },
+    {
+      "path": "site/play.html",
+      "bytes": 2894,
+      "sha256": "1391d1c445afdfe5eb6cec70a32d4717301d6f79e7cd4ba0d160c0ad68e09ddf"
+    },
+    {
+      "path": "site/roster.html",
+      "bytes": 1038,
+      "sha256": "a9d2a51e294482538998658f081cacba6c6a81aa8e286191cf8e8bd350c26b0f"
+    },
+    {
+      "path": "site/sidecars/bitnetCloud.js",
+      "bytes": 4513,
+      "sha256": "7cffb34d7451125a39939166736c1445b79cc9483108d4487b682d9d9391c4c0"
+    },
+    {
+      "path": "site/stages.html",
+      "bytes": 2028,
+      "sha256": "cb602a7aa03e09ae0405dde8267a67b1cf4fc6395ae653f58df5e4e54f89a960"
+    },
+    {
+      "path": "site/thumb.jpg",
+      "bytes": 16745,
+      "sha256": "882fed43b47121e91766797f1f0b1668438a9ecb315b6b454021a87b59732f3c"
+    }
+  ]
+}

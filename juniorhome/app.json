@@ -1,7 +1,7 @@
 {
   "id": "frameforge.2d",
   "name": "FrameForge 2D",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "kind": "local_game",
   "runtime": "juniorhome.webview",
   "entry": "site/play.html",
@@ -10,6 +10,9 @@
     "format": "ternary_packed_2bit",
     "dims": [8, 16],
     "role": "cpu_policy_logits_only",
+    "scale_knockback": false,
+    "zero_multiply_tick": true,
+    "rate": 0.05,
     "mlx_module": "cloudcover95/BitNet-mlx",
     "fallback": "stdlib_matvec"
   },
